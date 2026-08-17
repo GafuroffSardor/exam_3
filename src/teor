@@ -1,0 +1,203 @@
+Collections
+
+Collection — obyektlar guruhini saqlash uchun asosiy interfeys.
+
+List — tartibli kolleksiya, takroriy elementlarga ruxsat beradi.
+
+Set — faqat noyob (unique) elementlarni saqlovchi kolleksiya.
+
+Queue — FIFO (First In First Out) tamoyili bo'yicha ishlovchi kolleksiya.
+
+Map — kalit-qiymat (key-value) juftliklarini saqlovchi kolleksiya.
+
+List implementatsiyalari
+
+ArrayList — dinamik massiv asosida ishlaydi. add O(n) delete O(n) get o(1). default capacity 16. size 1.5 baravat oshadi.
+
+LinkedList — bog'langan tugunlar (Node) asosida ishlaydi.
+
+Vector — synchronized (thread-safe) ArrayList.
+
+Stack — LIFO (Last In First Out) tamoyili bo'yicha ishlovchi kolleksiya.
+
+Set implementatsiyalari
+
+HashSet — tartibni saqlamaydi, eng tez ishlaydi.
+
+LinkedHashSet — qo'shilish tartibini saqlaydi.
+
+TreeSet — elementlarni avtomatik saralaydi.
+
+Map implementatsiyalari
+
+HashMap — tartibsiz hash jadval.
+
+LinkedHashMap — qo'shilish tartibini saqlovchi HashMap.
+
+TreeMap — kalitlarni saralovchi Map.
+
+Hashtable — synchronized HashMap (legacy).
+
+Queue implementatsiyalari
+
+ArrayDeque — tezkor ikki tomonlama navbat.
+
+PriorityQueue — ustuvorlik (priority) bo'yicha saralaydi.
+
+LinkedList — Queue sifatida ham ishlatilishi mumkin.
+
+Iteratorlar
+
+Iterator — kolleksiyani faqat oldinga aylanib chiqadi.
+
+ListIterator — List kolleksiyasini oldinga va orqaga aylanadi.
+
+Iterable — for-each orqali aylanishga imkon beradi.
+
+Enumeration — eski Iterator.
+
+Saralash
+
+Comparable — obyektning tabiiy (natural) tartibini belgilaydi.
+
+Comparator — tashqi (custom) tartibni belgilaydi.
+
+Generics
+
+Generics — tip xavfsizligini (type safety) ta'minlaydi.
+
+Type Erasure — compile vaqtida generic ma'lumotlari o'chiriladi.
+
+Bounded Type — generic tipni extends bilan cheklash.
+
+Wildcard (?) — noma'lum tip.
+
+? extends T — o'qish (Producer) uchun.
+
+? super T — yozish (Consumer) uchun.
+
+PECS — Producer Extends, Consumer Super.
+
+Exception
+
+Exception — dastur bajarilishidagi boshqariladigan xatolik.
+
+Error — JVM darajasidagi jiddiy xatolik.
+
+Checked Exception — compiler tekshiradigan exception.
+
+Unchecked Exception — RuntimeException avlodlari.
+
+RuntimeException — bajarilish vaqtida yuz beradigan exception.
+
+try — xavfli kod bloki.
+
+catch — exceptionni ushlaydi.
+
+finally — deyarli har doim bajariladi.
+
+throw — exceptionni tashlaydi.
+
+throws — metod exception tashlashi mumkinligini bildiradi.
+
+Stack Trace — xatolik yuz bergan metodlar ketma-ketligi.
+
+Chained Exception — asl sababni saqlovchi exception.
+
+Hash
+
+hashCode() — obyektning hash kodini qaytaradi.
+
+equals() — obyektlarning mantiqiy tengligini tekshiradi.
+
+Collision — ikki obyektning hash kodi bir xil bo'lishi.
+
+Nusxa olish
+
+Shallow Copy — reference maydonlar umumiy qoladi.
+
+Deep Copy — barcha obyektlar alohida nusxalanadi.
+
+Views
+
+View — original kolleksiyaning ko'rinishi (nusxasi emas).
+
+subList() — listning bir qismini view sifatida qaytaradi.
+
+unmodifiableList() — o'zgartirib bo'lmaydigan view.
+
+synchronizedList() — thread-safe view.
+
+Arrays.asList() — massiv asosidagi o'lchami o'zgarmaydigan list.
+
+emptyList() — bo'sh immutable list.
+
+singletonList() — bitta elementli immutable list.
+
+Collections algoritmlari
+
+sort() — saralaydi.
+
+reverse() — teskari qiladi.
+
+shuffle() — aralashtiradi.
+
+binarySearch() — ikkilik qidiruv.
+
+max() — eng katta elementni topadi.
+
+min() — eng kichik elementni topadi.
+
+frequency() — element necha marta uchrashini hisoblaydi.
+
+swap() — ikki elementni almashtiradi.
+
+fill() — listni bitta qiymat bilan to'ldiradi.
+
+addAll() — bir nechta element qo'shadi.
+
+nCopies() — bir xil elementlardan list yaratadi.
+
+SOLID
+
+Single Responsibility Principle (SRP) — har bir klass faqat bitta vazifani bajarishi kerak.
+
+Open/Closed Principle (OCP) — kengaytirish uchun ochiq, o'zgartirish uchun yopiq.
+
+Liskov Substitution Principle (LSP) — voris klass ota klass o'rnini bosa olishi kerak.
+
+Interface Segregation Principle (ISP) — kichik interfeyslar katta interfeysdan afzal.
+
+Dependency Inversion Principle (DIP) — interfeyslarga bog'lanish kerak, konkret klasslarga emas.
+
+Internationalization
+
+Internationalization (I18N) — dasturga ko'p tillilikni qo'shish.
+
+Localization (L10N) — dasturani ma'lum til yoki hududga moslashtirish.
+
+Locale — til va hududni ifodalovchi obyekt.
+
+ResourceBundle — turli tillardagi matnlarni yuklaydi.
+
+NumberFormat — son va valyutani formatlaydi.
+
+DateFormat — sana va vaqtni formatlaydi.
+
+Properties — key=value ko'rinishidagi konfiguratsiya fayli.
+
+Ma'lumotlar tuzilmalari
+
+Dynamic Array — hajmi avtomatik kattalashadigan massiv.
+
+Stack — LIFO (Oxirgi kirgan — birinchi chiqadi).
+
+Queue — FIFO (Birinchi kirgan — birinchi chiqadi).
+
+Deque — ikki tomonlama navbat.
+
+Node — bog'langan ro'yxat elementi.
+
+Red-Black Tree — o'zini muvozanatlashtiruvchi qidiruv daraxti.
+
+Hash Table — hash kod orqali tez qidirishni ta'minlaydigan ma'lumotlar tuzilmasi.
